@@ -7,7 +7,7 @@ using namespace std;
 int main()
 {
 #if 1 // ADT ArrayList
-    List mylist(3);
+    List mylist(8); // degisiklik yapýlsý
     printf("Printing empty list\n");
     mylist.Print();
     printf("Appending 10\n");
